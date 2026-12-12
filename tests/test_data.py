@@ -1,4 +1,4 @@
-import pmrt.data as data
+from pmrt import data
 from pmrt.data import CollectionStats, MarketMetadata, normalize_history, normalize_markets
 
 
