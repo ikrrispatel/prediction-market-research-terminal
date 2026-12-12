@@ -3,7 +3,9 @@ name = "prediction-market-research-terminal"
 version = "0.1.0"
 description = "Reproducible calibration and execution research for binary prediction markets"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+  "duckdb>=1.2.0",
+]
 
 [project.scripts]
 pmrt = "pmrt.cli:main"
@@ -17,4 +19,4 @@ testpaths = ["tests"]
 pythonpath = ["."]
 
 [dependency-groups]
-dev = ["pytest>=8.0"]
+dev = ["coverage>=7.0", "hypothesis>=6.0", "pytest>=8.0"]

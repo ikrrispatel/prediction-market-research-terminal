@@ -1,0 +1,36 @@
+{
+  "source": "Polymarket public Gamma API and Data API v2",
+  "collected_at": "2026-12-12",
+  "query": {
+    "market_endpoint": "https://gamma-api.polymarket.com/markets",
+    "history_endpoint": "https://data-api.polymarket.com/v2/prices-history",
+    "market_filter": "active=true&closed=false",
+    "market_page_size": 100,
+    "max_markets": 200,
+    "history_interval": "1d",
+    "history_page_size": 1000
+  },
+  "counts": {
+    "market_pages": 2,
+    "markets_seen": 200,
+    "markets_kept": 200,
+    "history_requests": 400,
+    "observations_seen": 263843,
+    "observations_kept": 263843,
+    "invalid_rows": 0,
+    "duplicates": 0,
+    "request_errors": 0
+  },
+  "coverage": {
+    "distinct_markets": 200,
+    "min_timestamp": "2026-12-11T21:27:00+00:00",
+    "max_timestamp": "2026-12-12T21:28:34+00:00",
+    "resolved_outcome_labels": 0,
+    "note": "This run intentionally collected active markets. The public v2 history endpoint returned current accessible price observations; it is not represented as a long historical resolved-market sample."
+  },
+  "artifacts": {
+    "local_database": ".data/polymarket-active.duckdb",
+    "markets_parquet_sha256": "a8e0b2cd81d0428ec6514e4d7daff66893a17f8e65e2d399cef2f39bac94752f",
+    "observations_parquet_sha256": "82394b7ebbacd2fb60a2363f7c58affd1b8f4863c87e6109d4ce73345f7c128752"
+  }
+}

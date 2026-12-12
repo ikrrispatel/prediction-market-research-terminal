@@ -18,7 +18,38 @@
       "log_loss": 0.637600701488524,
       "reliability_gap": 0.47045634920634916,
       "max_bin_gap": 0.509345238095238
+    },
+    "constant_baseline": {
+      "count": 6,
+      "brier": 0.32653061224489793,
+      "log_loss": 0.8472978603872036,
+      "reliability_gap": 0.5714285714285714,
+      "max_bin_gap": 0.5714285714285714
+    },
+    "brier_decomposition": {
+      "score": 0.16171666666666665,
+      "uncertainty": 0.0,
+      "resolution": 0.0,
+      "reliability": 0.16100555555555554,
+      "within_bin_variance": 0.0007111111111111111
     }
+  },
+  "risk": {
+    "max_drawdown": 0.0,
+    "volatility": 0.0,
+    "annualized_mean_return": 0.0,
+    "sharpe_like": 0.0,
+    "last_drawdown": 0.0
+  },
+  "expected_value": {
+    "mean_entry_edge": -0.10166666666666668,
+    "mean_kelly_fraction": 0.004121209112492954
+  },
+  "bootstrap": {
+    "test_brier_ci95": [
+      0.12913333333333332,
+      0.19976666666666668
+    ]
   },
   "backtest": {
     "train": {

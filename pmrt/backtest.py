@@ -22,6 +22,7 @@ def run_threshold_backtest(observations: list[MarketObservation], split: str, in
     cash, position, fees, slippage, settled = initial_cash, 0.0, 0.0, 0.0, 0.0
     fills: list[Fill] = []
     equity: list[float] = []
+    positions: list[float] = []
     for obs in ordered:
         edge = obs.probability - 0.5
         if edge >= config.entry_threshold and position < config.max_position and obs.volume > 0:
@@ -36,9 +37,10 @@ def run_threshold_backtest(observations: list[MarketObservation], split: str, in
             fills.append(Fill(obs.market_id, obs.timestamp, "buy", quantity, execution_price, fee, quantity * slip))
         mark = cash + position * obs.probability
         equity.append(mark)
+        positions.append(position)
         if obs.outcome is not None:
             settled += position * obs.outcome
             cash += position * obs.outcome
             position = 0.0
     final_cash = cash + position * ordered[-1].probability
-    return BacktestResult(split, initial_cash, final_cash, settled - initial_cash, fees, slippage, tuple(fills), tuple(equity))
+    return BacktestResult(split, initial_cash, final_cash, settled - initial_cash, fees, slippage, tuple(fills), tuple(equity), tuple(positions))

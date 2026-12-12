@@ -2,7 +2,7 @@
 
 ## Scope
 
-Build a reproducible Python research terminal for binary prediction markets. The first release covers CSV/JSONL ingestion, strict chronological train/test splits, probability calibration diagnostics, a threshold strategy, explicit fees/slippage, mark-to-market equity, and deterministic JSON/CSV reports.
+Upgrade the MVP into a reproducible quantitative research platform. The upgrade adds a current Polymarket Data API v2 collector, raw-response cache, schema validation, deduplication, DuckDB/Parquet storage, walk-forward research, calibration decomposition, Kelly sizing, bootstrap intervals, event-driven replay, and a utility-first HTML research interface.
 
 ## Acceptance criteria
 
@@ -11,6 +11,8 @@ Build a reproducible Python research terminal for binary prediction markets. The
 - Execution simulation handles partial fills, cash/position conservation, and settlement.
 - A seeded demo produces reproducible train/test results and a benchmark command.
 - README, architecture, license review, CI, security configuration, and profile-sync review are present.
+- The collector can reproduce a real-data manifest and explicitly records API gaps, row counts, hashes, and source terms.
+- Benchmarks cover 1,000, 10,000, and 100,000 observations with measured runtime and memory methodology.
 
 ## Integration order
 

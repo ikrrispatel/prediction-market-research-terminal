@@ -47,6 +47,7 @@ class BacktestResult:
     slippage: float
     fills: tuple[Fill, ...]
     equity_curve: tuple[float, ...]
+    position_curve: tuple[float, ...]
 
     @property
     def return_pct(self) -> float:

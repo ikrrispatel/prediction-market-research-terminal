@@ -1,17 +1,21 @@
 # Publication readiness
 
-Status: ready for user review; not approved for public publication.
+Status: not ready for public publication until the user reviews this upgrade; implementation evidence is substantially expanded.
 
 ## Evidence
 
 - Implementation is independently authored; reference license review is in `references/LICENSE_REVIEW.md`.
-- Demo is deterministic and synthetic. It reports raw/shrunk out-of-sample calibration and train/test execution costs without claiming live performance.
-- Quality gate: PASS on 2026-12-12. Five tests passed; Ruff, Gitleaks, Trivy, and Semgrep passed with zero findings.
-- Benchmark: `python -m timeit -n 3 -r 3 ... build_report(x)` measured 72.4 microseconds per report build for the 20-row demo fixture on the local machine. This is a local fixture measurement, not a production throughput claim.
+- Demo is deterministic and synthetic. It reports raw/shrunk out-of-sample calibration, a constant baseline, Brier decomposition, bootstrap interval, risk, Kelly, and train/test execution costs without claiming live performance.
+- Public active-market ingestion: 200 markets, 263,843 genuine price observations, 400 paginated history requests, 0 invalid rows, 0 duplicates, 0 request errors. Coverage was 2026-12-11T21:27Z through 2026-12-12T21:28Z; no resolution labels were present. Evidence: `reports/data-collection-2026-12-12.json`.
+- Public resolved calibration snapshot: 1,815 source rows, 4,900 non-missing checkpoints, CC BY 4.0, SHA-256 `cae50d5b754cf8e035b381352f300410b953195ed8d0ec732a9cf5b1cf58f495`. Brier 0.08113, log loss 0.25585, reliability gap 0.01925. Evidence: `reports/resolved-calibration.json`.
+- Tests: 14 passed, including unit, integration, invalid-input, ingestion, property-based, and regression-style algorithm checks.
+- Quality gate: PASS on 2026-12-12. Ruff, Gitleaks, Trivy, and Semgrep passed with zero findings.
+- Benchmark: deterministic single-process workload on macOS 27 arm64, Mac16,8, 12 CPUs, 24 GiB RAM, Python 3.15.3. Throughput was 1.24M rows/s at 1,000 rows, 1.42M rows/s at 10,000 rows, and 1.30M rows/s at 100,000 rows; max RSS was 24.0/27.0/57.8 MiB. Evidence: `reports/benchmark.json` and `benchmarks/run_benchmark.py`.
 
 ## Remaining review items
 
-- Confirm the scope and wording of the README.
-- Decide whether to add a venue adapter and historical-data snapshot before release.
+- Confirm the scope and wording of the README and generated dashboard.
+- Decide whether a longer resolved historical snapshot with redistribution rights is required before release; current public v2 API coverage for active markets is short-window and the resolved snapshot is a separate CC BY research sample.
+- Review API terms and rate limits before any scheduled collection.
 - Approve or reject public repository creation/publication separately from this local implementation.
 - If released, update the profile-sync proposal with the final repository URL and approved metadata.

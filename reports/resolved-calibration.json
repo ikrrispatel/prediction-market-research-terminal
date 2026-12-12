@@ -1,0 +1,15 @@
+{
+  "source": "Polymarket View",
+  "license": "CC BY 4.0",
+  "url": "https://polymarkettrader.com/data/",
+  "sha256": "cae50d5b754cf8e035b381352f300410b953195ed8d0ec732a9cf5b1cf58f495",
+  "source_rows": 1815,
+  "checkpoint_rows": 4900,
+  "metrics": {
+    "count": 4900,
+    "brier": 0.08113158474489796,
+    "log_loss": 0.2558530842697357,
+    "reliability_gap": 0.019251122448979596,
+    "max_bin_gap": 0.10531349206349205
+  }
+}

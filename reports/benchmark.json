@@ -1,0 +1,31 @@
+{
+  "python": "3.15.3",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "hardware": {
+    "processor": "arm",
+    "cpu_count": 12,
+    "model": "Mac16,8",
+    "memory_bytes": "25769803776"
+  },
+  "method": "calibration_summary + threshold backtest; deterministic generated inputs; single process",
+  "results": [
+    {
+      "observations": 1000,
+      "seconds": 0.0008084169821813703,
+      "rows_per_second": 1236985.394964956,
+      "max_rss_kb": 24002560
+    },
+    {
+      "observations": 10000,
+      "seconds": 0.0070295840268954635,
+      "rows_per_second": 1422559.2811380601,
+      "max_rss_kb": 27049984
+    },
+    {
+      "observations": 100000,
+      "seconds": 0.07717158296145499,
+      "rows_per_second": 1295813.7718899345,
+      "max_rss_kb": 57835520
+    }
+  ]
+}
