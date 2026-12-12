@@ -11,21 +11,21 @@
   "results": [
     {
       "observations": 1000,
-      "seconds": 0.0008084169821813703,
-      "rows_per_second": 1236985.394964956,
-      "max_rss_kb": 24002560
+      "seconds": 0.000936749973334372,
+      "rows_per_second": 1067520.7136013987,
+      "max_rss_kb": 21872640
     },
     {
       "observations": 10000,
-      "seconds": 0.0070295840268954635,
-      "rows_per_second": 1422559.2811380601,
-      "max_rss_kb": 27049984
+      "seconds": 0.007531457929871976,
+      "rows_per_second": 1327764.1717066572,
+      "max_rss_kb": 25182208
     },
     {
       "observations": 100000,
-      "seconds": 0.07717158296145499,
-      "rows_per_second": 1295813.7718899345,
-      "max_rss_kb": 57835520
+      "seconds": 0.08129200001712888,
+      "rows_per_second": 1230133.3461955567,
+      "max_rss_kb": 56492032
     }
   ]
 }

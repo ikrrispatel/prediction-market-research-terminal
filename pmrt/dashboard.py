@@ -36,7 +36,7 @@ def render(observations, report: dict) -> str:
     market_ids = sorted(by_market)
     if len(market_ids) >= 2:
         for left, right in itertools.pairwise(market_ids):
-            if len(by_market[left]) == len(by_market[right]):
+            if len(by_market[left]) == len(by_market[right]) and len(by_market[left]) >= 2:
                 relationships.append((left, right, pairwise_correlation(by_market[left], by_market[right])))
     relationship_rows = "".join(f"<tr><td>{left}</td><td>{right}</td><td>{value:.3f}</td></tr>" for left, right, value in relationships) or '<tr><td colspan="3">Need two equal-length market series for a pairwise estimate.</td></tr>'
     baseline = report["calibration"]["constant_baseline"]
