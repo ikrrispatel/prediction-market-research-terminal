@@ -8,6 +8,7 @@ Review date: 2026-12-12.
 - `evan-kolberg/prediction-market-backtesting`: public GitHub repository inspected at the user-provided URL. It includes `LICENSE` (GPL family), `COPYING`, `COPYING.LESSER`, and `NOTICE`; its license and dependency notices were read. No source code was copied or linked into this repository.
 - Polymarket public API data: the collector uses the public Gamma and Data API v2 endpoints for read-only research. API terms and endpoint behavior should be rechecked before redistribution; this repository stores local derived artifacts and source URLs, not a public data mirror.
 - Repomix v1.19.0 was run against both checkouts with generated outputs kept outside this repository. Serena symbol overviews were used for the typed market-universe store and the backtesting fill, fee, and reporting modules.
+- The second review and improvement mapping are recorded in `references/REFERENCE_REVIEW.md`.
 
 ## Reuse decision
 
