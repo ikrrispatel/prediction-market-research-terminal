@@ -31,3 +31,7 @@ Supported input columns are `market_id,timestamp,probability,outcome,spread,volu
 ## Status
 
 This is a research and simulation platform, not trading advice or an execution gateway. A publication-readiness report and profile synchronization proposal are maintained under the ProjectForge workspace after validation.
+
+## License and attribution
+
+Independently authored source code is released under the [MIT License](LICENSE). Reference repositories are used for architectural comparison only; their licenses and notices remain theirs. The optional resolved calibration adapter uses a separately attributed Polymarket View snapshot identified as CC BY 4.0 in [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md). No live trading or order placement is implemented.

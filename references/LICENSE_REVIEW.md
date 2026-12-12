@@ -12,4 +12,4 @@ Review date: 2026-12-12.
 
 ## Reuse decision
 
-This project is independently authored under no third-party source license. It reimplements generic concepts—market observations, chronological splits, calibration metrics, fee/slippage ledgers, and deterministic reports—from first principles. Generic ideas and APIs are not copied expression. The upstream repositories remain the correct attribution targets for their own implementations.
+This project is independently authored and its source code is released under the repository MIT License. It reimplements generic concepts—market observations, chronological splits, calibration metrics, fee/slippage ledgers, and deterministic reports—from first principles. Generic ideas and APIs are not copied expression. The upstream repositories remain the correct attribution targets for their own implementations; their code, licenses, and notices are not relicensed here. The optional resolved snapshot remains separately attributed as CC BY 4.0 and is not redistributed in the repository.
