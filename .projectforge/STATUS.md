@@ -1,10 +1,10 @@
 # Project status
 
-- Phase: upgrade-review-ready
-- Current objective: user review before any public release
-- Last validation: complete ProjectForge quality gate passed after the sparse relationship-series regression fix; 16 tests and 87% statement coverage
-- Open blockers: public API history is short-window for active markets; no live trading; repository still needs an explicit LICENSE decision; public GitHub publication requires explicit approval
-- Next action: review the upgraded publication-readiness report and approve/reject further data scope
+- Phase: published-v1.0.0
+- Current objective: maintain the public research and simulation platform
+- Last validation: strict ProjectForge gate passed locally; GitHub Actions CI passed on dabe30d; v1.0.0 published
+- Open limitations: public API history is short-window for active markets; resolved calibration uses a separate CC BY sample; no live trading or historical L2 replay
+- Next action: future improvements require a new scoped change and fresh evidence
 
 ## Validation evidence
 

@@ -1,6 +1,6 @@
 # Publication readiness
 
-Status: not ready for public publication until the user reviews this upgrade; implementation evidence is substantially expanded.
+Status: publicly released as `v1.0.0` after user approval, strict ProjectForge validation, and successful GitHub Actions CI.
 
 ## Evidence
 
@@ -17,6 +17,6 @@ Status: not ready for public publication until the user reviews this upgrade; im
 - Confirm the scope and wording of the README and generated dashboard.
 - Decide whether a longer resolved historical snapshot with redistribution rights is required before release; current public v2 API coverage for active markets is short-window and the resolved snapshot is a separate CC BY research sample.
 - Review API terms and rate limits before any scheduled collection.
-- Approve or reject public repository creation/publication separately from this local implementation.
-- If released, update the profile-sync proposal with the final repository URL and approved metadata.
-- Final review finding: the repository currently has no `LICENSE` file and no Git remote; choose and add an explicit license, then create/configure the public repository only after approval.
+- Public repository: https://github.com/ikrrispatel/prediction-market-research-terminal
+- GitHub Actions CI passed on the publication commit; v1.0.0 release is available at the public repository.
+- Remaining limitations are methodological: active-market API coverage is short-window, the resolved sample is a separate CC BY calibration dataset, and historical L2 depth is unavailable for realistic order-book replay.
