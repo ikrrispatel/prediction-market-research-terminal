@@ -1,0 +1,167 @@
+{
+  "observations": 20,
+  "split": {
+    "train": 14,
+    "test": 6
+  },
+  "calibration": {
+    "raw_test": {
+      "count": 6,
+      "brier": 0.16171666666666665,
+      "log_loss": 0.5123129013486825,
+      "reliability_gap": 0.39833333333333326,
+      "max_bin_gap": 0.4466666666666666
+    },
+    "shrunk_test": {
+      "count": 6,
+      "brier": 0.2223660785147392,
+      "log_loss": 0.637600701488524,
+      "reliability_gap": 0.47045634920634916,
+      "max_bin_gap": 0.509345238095238
+    }
+  },
+  "backtest": {
+    "train": {
+      "split": "train",
+      "initial_cash": 1000.0,
+      "final_cash": 977.6159999999998,
+      "settled_pnl": -860.0,
+      "fees": 3.184,
+      "slippage": 4.3999999999999995,
+      "fills": [
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-02 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.64,
+          "fee": 0.256,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-03 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.6900000000000001,
+          "fee": 0.276,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-04 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.73,
+          "fee": 0.292,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-05 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.77,
+          "fee": 0.308,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-06 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.8,
+          "fee": 0.32,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-07 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.8200000000000001,
+          "fee": 0.32800000000000007,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-08 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.78,
+          "fee": 0.31200000000000006,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-09 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.75,
+          "fee": 0.3,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-10 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.71,
+          "fee": 0.284,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-11 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.66,
+          "fee": 0.264,
+          "slippage": 0.4
+        },
+        {
+          "market_id": "election-1",
+          "timestamp": "2025-01-12 00:00:00+00:00",
+          "side": "buy",
+          "quantity": 20.0,
+          "price": 0.61,
+          "fee": 0.244,
+          "slippage": 0.4
+        }
+      ],
+      "equity_curve": [
+        1000.0,
+        999.3439999999999,
+        1006.2679999999999,
+        1012.1759999999999,
+        1017.2679999999999,
+        1021.5479999999999,
+        1025.2199999999998,
+        1028.5079999999998,
+        1032.6079999999997,
+        1017.3239999999997,
+        1002.8599999999997,
+        989.4159999999997,
+        977.6159999999998,
+        977.6159999999998
+      ]
+    },
+    "test": {
+      "split": "test",
+      "initial_cash": 1000.0,
+      "final_cash": 1000.0,
+      "settled_pnl": -1000.0,
+      "fees": 0.0,
+      "slippage": 0.0,
+      "fills": [],
+      "equity_curve": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+      ]
+    }
+  }
+}

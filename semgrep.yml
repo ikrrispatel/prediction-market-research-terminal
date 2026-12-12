@@ -1,0 +1,8 @@
+rules:
+  - id: no-eval-or-exec
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: exec(...)
+    message: Dynamic code execution is not allowed in the research kernel.
+    severity: ERROR
+    languages: [python]

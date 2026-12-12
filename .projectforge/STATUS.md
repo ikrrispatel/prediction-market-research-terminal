@@ -1,7 +1,7 @@
 # Project status
 
-- Phase: initialized
-- Current objective: define requirements and acceptance criteria
-- Last validation: repository initialization
-- Open blockers: none recorded
-- Next action: run the ProjectForge project prompt
+- Phase: implementation
+- Current objective: complete and validate the research platform
+- Last validation: vault validation passed; reference repositories inspected with Serena and Repomix
+- Open blockers: live vendor data adapters are intentionally out of scope for the first release
+- Next action: implement core modules, tests, demo artifacts, and quality gate
